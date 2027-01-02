@@ -1186,43 +1186,43 @@ price_date,run_date,env_label,env_warnings,item,sector,sector_label,rel_score,ti
 2026-12-30,2026-12-30,Caution,1,stock,XLB,Lagging,,SW,put ideas,Breaking down,38.4600,-13.5826,-2.0072,2027-02-10,39.8930,3.7260
 2026-12-30,2026-12-30,Caution,1,stock,XLB,Lagging,,NEM,put ideas,Breaking down,104.7700,-10.6427,-2.1590,2027-02-18,108.7515,3.8002
 2026-12-30,2026-12-30,Caution,1,stock,XLB,Lagging,,IP,put ideas,Breaking down,29.9400,-10.3548,-1.5086,2027-02-02,30.9700,3.4401
-2026-12-31,2026-12-31,Caution,1,sector,XLE,Leading,5.8686,,,,,,,,,
-2026-12-31,2026-12-31,Caution,1,sector,XLV,Weakening,5.4269,,,,,,,,,
-2026-12-31,2026-12-31,Caution,1,sector,XLP,Weakening,3.6946,,,,,,,,,
-2026-12-31,2026-12-31,Caution,1,sector,XLC,Leading,3.0104,,,,,,,,,
-2026-12-31,2026-12-31,Caution,1,sector,XLRE,Leading,2.2475,,,,,,,,,
-2026-12-31,2026-12-31,Caution,1,sector,XLY,Weakening,0.5531,,,,,,,,,
-2026-12-31,2026-12-31,Caution,1,sector,XLU,Lagging,-0.6086,,,,,,,,,
-2026-12-31,2026-12-31,Caution,1,sector,XLF,Lagging,-1.0391,,,,,,,,,
-2026-12-31,2026-12-31,Caution,1,sector,XLB,Improving,-3.4410,,,,,,,,,
-2026-12-31,2026-12-31,Caution,1,sector,XLI,Lagging,-5.3842,,,,,,,,,
-2026-12-31,2026-12-31,Caution,1,sector,XLK,Improving,-10.3283,,,,,,,,,
-2026-12-31,2026-12-31,Caution,1,stock,XLC,Leading,,DIS,long ideas,Pullback,133.1200,28.4367,1.6429,2027-02-01,123.0406,7.5717
-2026-12-31,2026-12-31,Caution,1,stock,XLRE,Leading,,CCI,long ideas,Pullback,88.8500,27.5965,0.8034,2027-02-03,84.1475,5.2927
-2026-12-31,2026-12-31,Caution,1,stock,XLC,Leading,,TKO,long ideas,Pullback,220.1200,21.5416,1.9861,2027-02-24,201.2752,8.5612
-2026-12-31,2026-12-31,Caution,1,stock,XLC,Leading,,OMC,long ideas,Pullback,89.8200,17.4173,0.5102,2027-02-17,86.0600,4.1861
-2026-12-31,2026-12-31,Caution,1,stock,XLRE,Leading,,AMT,long ideas,Pullback,195.8400,14.1997,0.9072,2027-02-23,186.2475,4.8981
-2026-12-31,2026-12-31,Caution,1,stock,XLE,Leading,,LNG,long ideas,Pullback,311.7800,13.9832,-0.1411,2027-02-25,301.2442,3.3793
-2026-12-31,2026-12-31,Caution,1,stock,XLE,Leading,,TRGP,long ideas,Pullback,311.3100,11.1732,1.3871,2027-02-18,295.1987,5.1753
-2026-12-31,2026-12-31,Caution,1,stock,XLE,Leading,,KMI,long ideas,Pullback,33.3700,9.5411,1.4124,2027-01-27,32.0599,3.9258
-2026-12-31,2026-12-31,Caution,1,stock,XLRE,Leading,,EXR,long ideas,Pullback,154.5200,8.8632,-1.3029,2027-02-18,152.1699,1.5209
-2026-12-31,2026-12-31,Caution,1,stock,XLRE,Leading,,SBAC,long ideas,Pullback,183.4200,8.3732,-0.8893,2027-03-01,180.3410,1.6786
-2026-12-31,2026-12-31,Caution,1,stock,XLC,Leading,,ECHO,long ideas,Pullback,98.9000,8.1113,0.6808,2027-03-01,94.2470,4.7047
-2026-12-31,2026-12-31,Caution,1,stock,XLE,Leading,,OKE,long ideas,Pullback,92.9800,7.1350,1.4102,2027-02-22,89.5242,3.7167
-2026-12-31,2026-12-31,Caution,1,stock,XLRE,Leading,,WELL,long ideas,Pullback,257.0100,5.1714,0.2662,2027-02-09,246.7854,3.9783
-2026-12-31,2026-12-31,Caution,1,stock,XLE,Leading,,WMB,long ideas,Pullback,72.6500,5.0037,0.8205,2027-02-09,69.9927,3.6576
-2026-12-31,2026-12-31,Caution,1,stock,XLRE,Leading,,VMRK,long ideas,Pullback,66.0800,2.6595,-0.6158,2027-02-11,64.7311,2.0414
-2026-12-31,2026-12-31,Caution,1,stock,XLC,Leading,,TMUS,long ideas,Pullback,168.8200,1.1623,1.3876,2027-01-28,163.1673,3.3483
-2026-12-31,2026-12-31,Caution,1,stock,XLC,Leading,,CMCSA,wait for pullback,Trending,27.2800,23.7117,2.8367,2027-01-28,25.1365,7.8573
-2026-12-31,2026-12-31,Caution,1,stock,XLC,Leading,,FOXA,wait for pullback,Trending,73.5500,16.0662,3.2314,2027-02-04,67.8682,7.7251
-2026-12-31,2026-12-31,Caution,1,stock,XLC,Leading,,VZ,wait for pullback,Trending,51.1600,9.0351,3.0742,2027-01-28,47.6673,6.8270
-2026-12-31,2026-12-31,Caution,1,stock,XLI,Lagging,,CAT,put ideas,Breaking down,567.7400,-29.5280,-0.8569,2027-02-02,581.4567,2.4160
-2026-12-31,2026-12-31,Caution,1,stock,XLI,Lagging,,ETN,put ideas,Breaking down,324.4900,-23.9616,-2.2719,2027-02-02,337.5702,4.0310
-2026-12-31,2026-12-31,Caution,1,stock,XLF,Lagging,,COF,put ideas,Breaking down,166.2800,-17.2417,-3.4240,2027-01-26,174.0069,4.6469
-2026-12-31,2026-12-31,Caution,1,stock,XLF,Lagging,,C,put ideas,Breaking down,109.7000,-16.2411,-1.6813,2027-01-14,112.7421,2.7731
-2026-12-31,2026-12-31,Caution,1,stock,XLF,Lagging,,BAC,put ideas,Breaking down,46.4900,-15.9813,-0.6894,2027-01-15,47.2437,1.6212
-2026-12-31,2026-12-31,Caution,1,stock,XLI,Lagging,,BA,put ideas,Breaking down,158.9800,-15.7144,-1.2183,2027-01-26,162.8723,2.4483
-2026-12-31,2026-12-31,Caution,1,stock,XLF,Lagging,,MS,put ideas,Breaking down,163.4700,-15.6165,-2.4304,2027-01-14,169.3797,3.6151
-2026-12-31,2026-12-31,Caution,1,stock,XLI,Lagging,,TT,put ideas,Breaking down,380.4300,-15.3015,-4.2119,2027-01-28,402.1041,5.6973
-2026-12-31,2026-12-31,Caution,1,stock,XLF,Lagging,,GS,put ideas,Breaking down,797.0200,-13.6803,-2.0470,2027-01-19,823.0389,3.2645
-2026-12-31,2026-12-31,Caution,1,stock,XLI,Lagging,,UBER,put ideas,Breaking down,58.3700,-12.4059,-4.2959,2027-02-03,61.8283,5.9247
+2026-12-31,2027-01-01,Caution,1,sector,XLE,Leading,5.8686,,,,,,,,,
+2026-12-31,2027-01-01,Caution,1,sector,XLV,Weakening,5.4269,,,,,,,,,
+2026-12-31,2027-01-01,Caution,1,sector,XLP,Weakening,3.6946,,,,,,,,,
+2026-12-31,2027-01-01,Caution,1,sector,XLC,Leading,3.0104,,,,,,,,,
+2026-12-31,2027-01-01,Caution,1,sector,XLRE,Leading,2.2475,,,,,,,,,
+2026-12-31,2027-01-01,Caution,1,sector,XLY,Weakening,0.5531,,,,,,,,,
+2026-12-31,2027-01-01,Caution,1,sector,XLU,Lagging,-0.6086,,,,,,,,,
+2026-12-31,2027-01-01,Caution,1,sector,XLF,Lagging,-1.0391,,,,,,,,,
+2026-12-31,2027-01-01,Caution,1,sector,XLB,Improving,-3.4410,,,,,,,,,
+2026-12-31,2027-01-01,Caution,1,sector,XLI,Lagging,-5.3842,,,,,,,,,
+2026-12-31,2027-01-01,Caution,1,sector,XLK,Improving,-10.3283,,,,,,,,,
+2026-12-31,2027-01-01,Caution,1,stock,XLC,Leading,,DIS,long ideas,Pullback,133.1200,28.4367,1.6429,2027-02-01,123.0406,7.5717
+2026-12-31,2027-01-01,Caution,1,stock,XLRE,Leading,,CCI,long ideas,Pullback,88.8500,27.5965,0.8034,2027-02-03,84.1475,5.2927
+2026-12-31,2027-01-01,Caution,1,stock,XLC,Leading,,TKO,long ideas,Pullback,220.1200,21.5416,1.9861,2027-02-24,201.2752,8.5612
+2026-12-31,2027-01-01,Caution,1,stock,XLC,Leading,,OMC,long ideas,Pullback,89.8200,17.4173,0.5102,2027-02-17,86.0600,4.1861
+2026-12-31,2027-01-01,Caution,1,stock,XLRE,Leading,,AMT,long ideas,Pullback,195.8400,14.1997,0.9072,2027-02-23,186.2475,4.8981
+2026-12-31,2027-01-01,Caution,1,stock,XLE,Leading,,LNG,long ideas,Pullback,311.7800,13.9832,-0.1411,2027-02-25,301.2442,3.3793
+2026-12-31,2027-01-01,Caution,1,stock,XLE,Leading,,TRGP,long ideas,Pullback,311.3100,11.1732,1.3871,2027-02-18,295.1987,5.1753
+2026-12-31,2027-01-01,Caution,1,stock,XLE,Leading,,KMI,long ideas,Pullback,33.3700,9.5411,1.4124,2027-01-27,32.0599,3.9258
+2026-12-31,2027-01-01,Caution,1,stock,XLRE,Leading,,EXR,long ideas,Pullback,154.5200,8.8632,-1.3029,2027-02-18,152.1699,1.5209
+2026-12-31,2027-01-01,Caution,1,stock,XLRE,Leading,,SBAC,long ideas,Pullback,183.4200,8.3732,-0.8893,2027-03-01,180.3410,1.6786
+2026-12-31,2027-01-01,Caution,1,stock,XLC,Leading,,ECHO,long ideas,Pullback,98.9000,8.1113,0.6808,2027-03-01,94.2470,4.7047
+2026-12-31,2027-01-01,Caution,1,stock,XLE,Leading,,OKE,long ideas,Pullback,92.9800,7.1350,1.4102,2027-02-22,89.5242,3.7167
+2026-12-31,2027-01-01,Caution,1,stock,XLRE,Leading,,WELL,long ideas,Pullback,257.0100,5.1714,0.2662,2027-02-09,246.7854,3.9783
+2026-12-31,2027-01-01,Caution,1,stock,XLE,Leading,,WMB,long ideas,Pullback,72.6500,5.0037,0.8205,2027-02-09,69.9927,3.6576
+2026-12-31,2027-01-01,Caution,1,stock,XLRE,Leading,,VMRK,long ideas,Pullback,66.0800,2.6595,-0.6158,2027-02-11,64.7311,2.0414
+2026-12-31,2027-01-01,Caution,1,stock,XLC,Leading,,TMUS,long ideas,Pullback,168.8200,1.1623,1.3876,2027-01-28,163.1673,3.3483
+2026-12-31,2027-01-01,Caution,1,stock,XLC,Leading,,CMCSA,wait for pullback,Trending,27.2800,23.7117,2.8367,2027-01-28,25.1365,7.8573
+2026-12-31,2027-01-01,Caution,1,stock,XLC,Leading,,FOXA,wait for pullback,Trending,73.5500,16.0662,3.2314,2027-02-04,67.8682,7.7251
+2026-12-31,2027-01-01,Caution,1,stock,XLC,Leading,,VZ,wait for pullback,Trending,51.1600,9.0351,3.0742,2027-01-28,47.6673,6.8270
+2026-12-31,2027-01-01,Caution,1,stock,XLI,Lagging,,CAT,put ideas,Breaking down,567.7400,-29.5280,-0.8569,2027-02-02,581.4567,2.4160
+2026-12-31,2027-01-01,Caution,1,stock,XLI,Lagging,,ETN,put ideas,Breaking down,324.4900,-23.9616,-2.2719,2027-02-02,337.5702,4.0310
+2026-12-31,2027-01-01,Caution,1,stock,XLF,Lagging,,COF,put ideas,Breaking down,166.2800,-17.2417,-3.4240,2027-01-26,174.0069,4.6469
+2026-12-31,2027-01-01,Caution,1,stock,XLF,Lagging,,C,put ideas,Breaking down,109.7000,-16.2411,-1.6813,2027-01-14,112.7421,2.7731
+2026-12-31,2027-01-01,Caution,1,stock,XLF,Lagging,,BAC,put ideas,Breaking down,46.4900,-15.9813,-0.6894,2027-01-15,47.2437,1.6212
+2026-12-31,2027-01-01,Caution,1,stock,XLI,Lagging,,BA,put ideas,Breaking down,158.9800,-15.7144,-1.2183,2027-01-26,162.8723,2.4483
+2026-12-31,2027-01-01,Caution,1,stock,XLF,Lagging,,MS,put ideas,Breaking down,163.4700,-15.6165,-2.4304,2027-01-14,169.3797,3.6151
+2026-12-31,2027-01-01,Caution,1,stock,XLI,Lagging,,TT,put ideas,Breaking down,380.4300,-15.3015,-4.2119,2027-01-28,402.1041,5.6973
+2026-12-31,2027-01-01,Caution,1,stock,XLF,Lagging,,GS,put ideas,Breaking down,797.0200,-13.6803,-2.0470,2027-01-19,823.0389,3.2645
+2026-12-31,2027-01-01,Caution,1,stock,XLI,Lagging,,UBER,put ideas,Breaking down,58.3700,-12.4059,-4.2959,2027-02-03,61.8283,5.9247
